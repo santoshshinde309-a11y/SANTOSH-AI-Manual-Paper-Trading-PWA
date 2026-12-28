@@ -1,0 +1,15 @@
+{
+  "name": "SANTOSH AI Paper Trading",
+  "short_name": "SANTOSH AI",
+  "description": "Manual paper trading journal — no live orders.",
+  "lang": "mr-IN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#08111f",
+  "theme_color": "#08111f",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
